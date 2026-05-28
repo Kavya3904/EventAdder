@@ -1,0 +1,157 @@
+/* app/contact-form.css */
+
+.form-section {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  scroll-margin-top: 80px;
+}
+
+.form-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.form-subtitle {
+  color: #666;
+  margin-bottom: 36px;
+  font-size: 1rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #111;
+  background: #fff;
+  transition: border-color 0.2s;
+  outline: none;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group input:disabled,
+.form-group textarea:disabled {
+  background: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.submit-btn {
+  padding: 14px 28px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  align-self: flex-start;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.submit-btn:disabled {
+  background: #93c5fd;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.error-banner {
+  padding: 12px 16px;
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+  color: #dc2626;
+  font-size: 0.9rem;
+}
+
+.recaptcha-notice {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: -8px;
+}
+
+.recaptcha-notice a {
+  color: #666;
+}
+
+.success-message,
+.already-submitted {
+  text-align: center;
+  padding: 60px 24px;
+  border: 2px dashed #d1fae5;
+  border-radius: 16px;
+  background: #f0fdf4;
+}
+
+.already-submitted {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.check-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  color: #16a34a;
+}
+
+.already-submitted .check-icon {
+  color: #2563eb;
+}
+
+.success-message h3,
+.already-submitted h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.success-message p,
+.already-submitted p {
+  color: #555;
+  font-size: 1rem;
+}
